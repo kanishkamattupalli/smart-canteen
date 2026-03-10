@@ -1,0 +1,5 @@
+{
+  "name": "Smart Canteen Demand Predictor",
+  "description": "An AI-powered platform to predict canteen food demand, reduce waste, and optimize resources.",
+  "requestFramePermissions": []
+}
